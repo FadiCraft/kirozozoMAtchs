@@ -1,28 +1,15 @@
 [
   {
-    "team1": "الخليج",
-    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8aed984d98ad8ac.webp",
-    "team2": "الاتحاد",
-    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8a7d8aad8add8a7d8af.webp",
-    "time": "12:55 PM",
-    "status": "لم تبدأ بعد",
-    "league": "",
-    "streamUrl": "",
-    "channel": "غير متوفر",
-    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٧:٢١:٥١ ص",
-    "stream": ""
-  },
-  {
     "team1": "الأهلي",
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8a3d987d984d98a.webp",
     "team2": "الفيصلي",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d981d98ad8b5d984d98a.webp",
-    "time": "3:15 PM",
-    "status": "لم تبدأ بعد",
+    "time": "16:15",
+    "status": "مباشر",
     "league": "",
-    "streamUrl": "",
+    "streamUrl": "https://912acsss8af382.siiir.online/playerv5.php?match=4789418&key=9f39972b67d6ce22189507d008acwc26",
     "channel": "غير متوفر",
-    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٧:٢١:٥١ ص",
+    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٤:٢٠:٠٨ م",
     "stream": ""
   },
   {
@@ -35,7 +22,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٧:٢١:٥١ ص",
+    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٤:٢٠:٠٨ م",
     "stream": ""
   },
   {
@@ -48,7 +35,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٧:٢١:٥١ ص",
+    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٤:٢٠:٠٨ م",
     "stream": ""
   },
   {
@@ -61,7 +48,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٧:٢١:٥١ ص",
+    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٤:٢٠:٠٨ م",
     "stream": ""
   },
   {
@@ -74,7 +61,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٧:٢١:٥١ ص",
+    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٤:٢٠:٠٨ م",
     "stream": ""
   },
   {
@@ -87,7 +74,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٧:٢١:٥١ ص",
+    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٤:٢٠:٠٨ م",
     "stream": ""
   },
   {
@@ -100,7 +87,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٧:٢١:٥١ ص",
+    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٤:٢٠:٠٨ م",
     "stream": ""
   },
   {
@@ -113,7 +100,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٧:٢١:٥١ ص",
+    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٤:٢٠:٠٨ م",
     "stream": ""
   },
   {
@@ -126,7 +113,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٧:٢١:٥١ ص",
+    "LastTime": "٤‏/١٢‏/٢٠٢٦، ٤:٢٠:٠٨ م",
     "stream": ""
   }
 ]

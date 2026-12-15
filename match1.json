@@ -4,12 +4,12 @@
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8a3d987d984d98a-5.webp",
     "team2": "الاتفاق",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8a7d8aad981d8a7d982.webp",
-    "time": "5:30 PM",
-    "status": "لم تبدأ بعد",
+    "time": "5:00 PM",
+    "status": "تبدأ قريباً  \n1m",
     "league": "",
-    "streamUrl": "",
+    "streamUrl": "https://912acsss8af382.siiir.online/playerv5.php?match=4789401&key=9f39972b67d6ce22189507d008acwc26",
     "channel": "غير متوفر",
-    "LastTime": "١٤‏/١٢‏/٢٠٢٦، ١١:٢٦:١٤ م",
+    "LastTime": "١٥‏/١٢‏/٢٠٢٦، ٤:٥٨:٥٢ م",
     "stream": ""
   },
   {
@@ -22,7 +22,20 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١٤‏/١٢‏/٢٠٢٦، ١١:٢٦:١٤ م",
+    "LastTime": "١٥‏/١٢‏/٢٠٢٦، ٤:٥٨:٥٢ م",
+    "stream": ""
+  },
+  {
+    "team1": "اتحاد العاصمة",
+    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d8aad8add8a7d8af-d8a7d984d8b9d8a7d8b5d985d8a9-2.webp",
+    "team2": "أولمبي الشلف",
+    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a3d988d984d985d8a8d98a-d8a7d984d8b4d984d981.webp",
+    "time": "7:00 PM",
+    "status": "لم تبدأ بعد",
+    "league": "",
+    "streamUrl": "",
+    "channel": "غير متوفر",
+    "LastTime": "١٥‏/١٢‏/٢٠٢٦، ٤:٥٨:٥٢ م",
     "stream": ""
   },
   {
@@ -35,7 +48,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١٤‏/١٢‏/٢٠٢٦، ١١:٢٦:١٤ م",
+    "LastTime": "١٥‏/١٢‏/٢٠٢٦، ٤:٥٨:٥٢ م",
     "stream": ""
   },
   {
@@ -48,7 +61,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١٤‏/١٢‏/٢٠٢٦، ١١:٢٦:١٤ م",
+    "LastTime": "١٥‏/١٢‏/٢٠٢٦، ٤:٥٨:٥٢ م",
     "stream": ""
   }
 ]

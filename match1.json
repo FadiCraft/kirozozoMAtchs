@@ -1,31 +1,5 @@
 [
   {
-    "team1": "باريس سان جيرمان",
-    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a8d8a7d8b1d98ad8b3-d8b3d8a7d986-d8acd98ad8b1d985d8a7d986-3.webp",
-    "team2": "صن داونز",
-    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8b5d986-d8afd8a7d988d986d8b2-1.webp",
-    "time": "4:00 PM",
-    "status": "لم تبدأ بعد",
-    "league": "",
-    "streamUrl": "",
-    "channel": "غير متوفر",
-    "LastTime": "١٦‏/١٢‏/٢٠٢٦، ٧:٥٨:٣٣ ص",
-    "stream": ""
-  },
-  {
-    "team1": "الفيحاء",
-    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d981d98ad8add8a7d8a1.webp",
-    "team2": "النصر",
-    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d986d8b5d8b1-3.webp",
-    "time": "4:00 PM",
-    "status": "لم تبدأ بعد",
-    "league": "",
-    "streamUrl": "",
-    "channel": "غير متوفر",
-    "LastTime": "١٦‏/١٢‏/٢٠٢٦، ٧:٥٨:٣٣ ص",
-    "stream": ""
-  },
-  {
     "team1": "كريستال بالاس",
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d983d8b1d98ad8b3d8aad8a7d984-d8a8d8a7d984d8a7d8b3-4.webp",
     "team2": "سندرلاند",
@@ -35,7 +9,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١٦‏/١٢‏/٢٠٢٦، ٧:٥٨:٣٣ ص",
+    "LastTime": "١٦‏/١٢‏/٢٠٢٦، ٦:٥١:٤٠ م",
     "stream": ""
   },
   {
@@ -48,7 +22,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١٦‏/١٢‏/٢٠٢٦، ٧:٥٨:٣٣ ص",
+    "LastTime": "١٦‏/١٢‏/٢٠٢٦، ٦:٥١:٤٠ م",
     "stream": ""
   },
   {
@@ -61,7 +35,33 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١٦‏/١٢‏/٢٠٢٦، ٧:٥٨:٣٣ ص",
+    "LastTime": "١٦‏/١٢‏/٢٠٢٦، ٦:٥١:٤٠ م",
+    "stream": ""
+  },
+  {
+    "team1": "باريس سان جيرمان",
+    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a8d8a7d8b1d98ad8b3-d8b3d8a7d986-d8acd98ad8b1d985d8a7d986-3.webp",
+    "team2": "صن داونز",
+    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8b5d986-d8afd8a7d988d986d8b2-1.webp",
+    "time": "17:00",
+    "status": "انتهت",
+    "league": "",
+    "streamUrl": "",
+    "channel": "غير متوفر",
+    "LastTime": "١٦‏/١٢‏/٢٠٢٦، ٦:٥١:٤٠ م",
+    "stream": ""
+  },
+  {
+    "team1": "الفيحاء",
+    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d981d98ad8add8a7d8a1.webp",
+    "team2": "النصر",
+    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d986d8b5d8b1-3.webp",
+    "time": "17:00",
+    "status": "انتهت",
+    "league": "",
+    "streamUrl": "",
+    "channel": "غير متوفر",
+    "LastTime": "١٦‏/١٢‏/٢٠٢٦، ٦:٥١:٤٠ م",
     "stream": ""
   }
 ]

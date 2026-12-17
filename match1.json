@@ -4,12 +4,12 @@
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d986d8acd985-d8a7d984d8a3d8add985d8b1.webp",
     "team2": "طرابزون سبور",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8b7d8b1d8a7d8a8d8b2d988d986-d8b3d8a8d988d8b1-2.webp",
-    "time": "8:00 PM",
-    "status": "لم تبدأ بعد",
+    "time": "21:00",
+    "status": "انتهت",
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١٧‏/١٢‏/٢٠٢٦، ٦:٥٤:٢٥ م",
+    "LastTime": "١٧‏/١٢‏/٢٠٢٦، ١٠:٤٢:٥٨ م",
     "stream": ""
   },
   {
@@ -17,12 +17,12 @@
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a3d98ad8a7d983d8b3.webp",
     "team2": "خيتافي",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8aed98ad8aad8a7d981d98a-2.webp",
-    "time": "8:00 PM",
-    "status": "لم تبدأ بعد",
+    "time": "21:00",
+    "status": "انتهت",
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١٧‏/١٢‏/٢٠٢٦، ٦:٥٤:٢٥ م",
+    "LastTime": "١٧‏/١٢‏/٢٠٢٦، ١٠:٤٢:٥٨ م",
     "stream": ""
   },
   {
@@ -30,12 +30,12 @@
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8b1d98ad8a7d984-d8a3d981d98ad984d8a7.webp",
     "team2": "ريال مدريد",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8b1d98ad8a7d984-d985d8afd8b1d98ad8af-4.webp",
-    "time": "8:00 PM",
-    "status": "لم تبدأ بعد",
+    "time": "21:00",
+    "status": "انتهت",
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١٧‏/١٢‏/٢٠٢٦، ٦:٥٤:٢٥ م",
+    "LastTime": "١٧‏/١٢‏/٢٠٢٦، ١٠:٤٢:٥٨ م",
     "stream": ""
   },
   {
@@ -43,12 +43,25 @@
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d981d984d98ad8aad988d988d8af-d8aad8a7d988d986.webp",
     "team2": "إيفرتون",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a5d98ad981d8b1d8aad988d986-3.webp",
-    "time": "8:00 PM",
-    "status": "لم تبدأ بعد",
+    "time": "21:00",
+    "status": "انتهت",
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١٧‏/١٢‏/٢٠٢٦، ٦:٥٤:٢٥ م",
+    "LastTime": "١٧‏/١٢‏/٢٠٢٦، ١٠:٤٢:٥٨ م",
+    "stream": ""
+  },
+  {
+    "team1": "باناثينيكوس",
+    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a8d8a7d986d8a7d8abd98ad986d98ad983d988d8b3.webp",
+    "team2": "برايتون",
+    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a8d8b1d8a7d98ad8aad988d986-4.webp",
+    "time": "21:00",
+    "status": "انتهت",
+    "league": "",
+    "streamUrl": "",
+    "channel": "غير متوفر",
+    "LastTime": "١٧‏/١٢‏/٢٠٢٦، ١٠:٤٢:٥٨ م",
     "stream": ""
   }
 ]

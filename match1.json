@@ -1,28 +1,15 @@
 [
   {
-    "team1": "الرياض",
-    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8b1d98ad8a7d8b6-1.webp",
-    "team2": "الهلال",
-    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d987d984d8a7d984-4.webp",
-    "time": "2:45 PM",
-    "status": "لم تبدأ بعد",
-    "league": "",
-    "streamUrl": "",
-    "channel": "غير متوفر",
-    "LastTime": "٢١‏/١٢‏/٢٠٢٦، ٨:٤٣:٤٤ ص",
-    "stream": ""
-  },
-  {
     "team1": "طرابزون سبور",
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8b7d8b1d8a7d8a8d8b2d988d986-d8b3d8a8d988d8b1-3.webp",
     "team2": "كوجا يلي سبور",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d983d988d8acd8a7-d98ad984d98a-d8b3d8a8d988d8b1.webp",
-    "time": "5:00 PM",
-    "status": "لم تبدأ بعد",
+    "time": "18:00",
+    "status": "مباشر",
     "league": "",
-    "streamUrl": "",
+    "streamUrl": "https://912acsss8af382.siiir.online/playerv5.php?match=4764334&key=298a5fb08863d3e7ec37e2ded1df0ee3",
     "channel": "غير متوفر",
-    "LastTime": "٢١‏/١٢‏/٢٠٢٦، ٨:٤٣:٤٤ ص",
+    "LastTime": "٢١‏/١٢‏/٢٠٢٦، ٦:١٦:٢٢ م",
     "stream": ""
   },
   {
@@ -30,12 +17,12 @@
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8a7d8aad8add8a7d8af-4.webp",
     "team2": "الشباب",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8b4d8a8d8a7d8a8-1.webp",
-    "time": "5:00 PM",
-    "status": "لم تبدأ بعد",
+    "time": "18:00",
+    "status": "مباشر",
     "league": "",
-    "streamUrl": "",
+    "streamUrl": "https://912acsss8af382.siiir.online/playerv5.php?match=4876160&key=298a5fb08863d3e7ec37e2ded1df0ee3",
     "channel": "غير متوفر",
-    "LastTime": "٢١‏/١٢‏/٢٠٢٦، ٨:٤٣:٤٤ ص",
+    "LastTime": "٢١‏/١٢‏/٢٠٢٦، ٦:١٦:٢٢ م",
     "stream": ""
   },
   {
@@ -48,7 +35,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٢١‏/١٢‏/٢٠٢٦، ٨:٤٣:٤٤ ص",
+    "LastTime": "٢١‏/١٢‏/٢٠٢٦، ٦:١٦:٢٢ م",
     "stream": ""
   },
   {
@@ -61,7 +48,20 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٢١‏/١٢‏/٢٠٢٦، ٨:٤٣:٤٤ ص",
+    "LastTime": "٢١‏/١٢‏/٢٠٢٦، ٦:١٦:٢٢ م",
+    "stream": ""
+  },
+  {
+    "team1": "الرياض",
+    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8b1d98ad8a7d8b6-1.webp",
+    "team2": "الهلال",
+    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d987d984d8a7d984-4.webp",
+    "time": "15:45",
+    "status": "انتهت",
+    "league": "",
+    "streamUrl": "",
+    "channel": "غير متوفر",
+    "LastTime": "٢١‏/١٢‏/٢٠٢٦، ٦:١٦:٢٢ م",
     "stream": ""
   }
 ]

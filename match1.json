@@ -1,5 +1,18 @@
 [
   {
+    "team1": "الترجي",
+    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8aad8b1d8acd98a-2.webp",
+    "team2": "الترجي الجرجيسي",
+    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8aad8b1d8acd98a-d8a7d984d8acd8b1d8acd98ad8b3d98a.webp",
+    "time": "1:00 PM",
+    "status": "لم تبدأ بعد",
+    "league": "",
+    "streamUrl": "",
+    "channel": "غير متوفر",
+    "LastTime": "٢٢‏/١٢‏/٢٠٢٦، ٧:١٢:٠٨ ص",
+    "stream": ""
+  },
+  {
     "team1": "شباب بلوزداد",
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8b4d8a8d8a7d8a8-d8a8d984d988d8b2d8afd8a7d8af-1.webp",
     "team2": "شبيبة القبائل",
@@ -9,7 +22,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٢٢‏/١٢‏/٢٠٢٦، ١٢:٥٠:٠٩ ص",
+    "LastTime": "٢٢‏/١٢‏/٢٠٢٦، ٧:١٢:٠٨ ص",
     "stream": ""
   },
   {
@@ -22,7 +35,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٢٢‏/١٢‏/٢٠٢٦، ١٢:٥٠:٠٩ ص",
+    "LastTime": "٢٢‏/١٢‏/٢٠٢٦، ٧:١٢:٠٨ ص",
     "stream": ""
   }
 ]

@@ -1,18 +1,5 @@
 [
   {
-    "team1": "نهضة بركان",
-    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d986d987d8b6d8a9-d8a8d8b1d983d8a7d986-4.webp",
-    "team2": "الوداد الرياضي تمارة",
-    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d988d8afd8a7d8af-d8a7d984d8b1d98ad8a7d8b6d98a-d8aad985d8a7d8b1d8a9-2.webp",
-    "time": "4:00 PM",
-    "status": "لم تبدأ بعد",
-    "league": "",
-    "streamUrl": "",
-    "channel": "غير متوفر",
-    "LastTime": "٢٣‏/١٢‏/٢٠٢٦، ٧:٢٣:٣٥ ص",
-    "stream": ""
-  },
-  {
     "team1": "الأهلي",
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8a3d987d984d98a-9.webp",
     "team2": "النصر",
@@ -20,9 +7,9 @@
     "time": "4:00 PM",
     "status": "لم تبدأ بعد",
     "league": "",
-    "streamUrl": "",
+    "streamUrl": "https://912acsss8af382.siiir.online/playerv5.php?match=4927320&key=298a5fb08863d3e7ec37e2ded1df0ee3",
     "channel": "غير متوفر",
-    "LastTime": "٢٣‏/١٢‏/٢٠٢٦، ٧:٢٣:٣٥ ص",
+    "LastTime": "٢٣‏/١٢‏/٢٠٢٦، ٣:٠٦:١٥ م",
     "stream": ""
   },
   {
@@ -35,7 +22,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٢٣‏/١٢‏/٢٠٢٦، ٧:٢٣:٣٥ ص",
+    "LastTime": "٢٣‏/١٢‏/٢٠٢٦، ٣:٠٦:١٥ م",
     "stream": ""
   },
   {
@@ -48,7 +35,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٢٣‏/١٢‏/٢٠٢٦، ٧:٢٣:٣٥ ص",
+    "LastTime": "٢٣‏/١٢‏/٢٠٢٦، ٣:٠٦:١٥ م",
     "stream": ""
   },
   {
@@ -61,7 +48,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٢٣‏/١٢‏/٢٠٢٦، ٧:٢٣:٣٥ ص",
+    "LastTime": "٢٣‏/١٢‏/٢٠٢٦، ٣:٠٦:١٥ م",
     "stream": ""
   },
   {
@@ -74,7 +61,7 @@
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٢٣‏/١٢‏/٢٠٢٦، ٧:٢٣:٣٥ ص",
+    "LastTime": "٢٣‏/١٢‏/٢٠٢٦، ٣:٠٦:١٥ م",
     "stream": ""
   }
 ]

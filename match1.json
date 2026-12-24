@@ -1,28 +1,15 @@
 [
   {
-    "team1": "طرابزون سبور",
-    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8b7d8b1d8a7d8a8d8b2d988d986-d8b3d8a8d988d8b1-4.webp",
-    "team2": "سيبات جينكليك سبور",
-    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8b3d98ad8a8d8a7d8aa-d8acd98ad986d983d984d98ad983-d8b3d8a8d988d8b1.webp",
-    "time": "4:00 PM",
-    "status": "لم تبدأ بعد",
-    "league": "",
-    "streamUrl": "",
-    "channel": "غير متوفر",
-    "LastTime": "٢٤‏/١٢‏/٢٠٢٦، ٢:٥٦:٣٦ م",
-    "stream": ""
-  },
-  {
     "team1": "سيراميكا كليوباترا",
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8b3d98ad8b1d8a7d985d98ad983d8a7-d983d984d98ad988d8a8d8a7d8aad8b1d8a7.webp",
     "team2": "الأهلي",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8a3d987d984d98a-10.webp",
-    "time": "6:00 PM",
-    "status": "لم تبدأ بعد",
+    "time": "19:00",
+    "status": "انتهت",
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٢٤‏/١٢‏/٢٠٢٦، ٢:٥٦:٣٦ م",
+    "LastTime": "٢٤‏/١٢‏/٢٠٢٦، ٨:٣٢:٤٠ م",
     "stream": ""
   },
   {
@@ -30,12 +17,12 @@
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8b1d8acd8a7d8a1-d8a7d984d8a8d98ad8b6d8a7d988d98a-3.webp",
     "team2": "الوداد الرياضي",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d988d8afd8a7d8af-d8a7d984d8b1d98ad8a7d8b6d98a-2.webp",
-    "time": "6:00 PM",
-    "status": "لم تبدأ بعد",
+    "time": "19:00",
+    "status": "انتهت",
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "٢٤‏/١٢‏/٢٠٢٦، ٢:٥٦:٣٦ م",
+    "LastTime": "٢٤‏/١٢‏/٢٠٢٦، ٨:٣٢:٤٠ م",
     "stream": ""
   }
 ]

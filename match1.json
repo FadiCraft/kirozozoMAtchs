@@ -1,15 +1,28 @@
 [
   {
+    "team1": "ليدز يونايتد",
+    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d984d98ad8afd8b2-d98ad988d986d8a7d98ad8aad8af-6.webp",
+    "team2": "إيفرتون",
+    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a5d98ad981d8b1d8aad988d986-7.webp",
+    "time": "21:00",
+    "status": "مباشر",
+    "league": "",
+    "streamUrl": "https://912acsss8af382.siiir.online/playerv5.php?match=4741916&key=298a5fb08863d3e7ec37e2ded1df0ee3",
+    "channel": "غير متوفر",
+    "LastTime": "١‏/١‏/٢٠٢٧، ٨:٣٥:٠٨ م",
+    "stream": ""
+  },
+  {
     "team1": "نيوم",
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d986d98ad988d985.webp",
     "team2": "الأهلي",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8a3d987d984d98a-12.webp",
-    "time": "2:00 PM",
-    "status": "لم تبدأ بعد",
+    "time": "15:00",
+    "status": "انتهت",
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١‏/١‏/٢٠٢٧، ١٢:٤٧:٣٤ م",
+    "LastTime": "١‏/١‏/٢٠٢٧، ٨:٣٥:٠٨ م",
     "stream": ""
   },
   {
@@ -17,12 +30,12 @@
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d8a3d987d984d98a-13.webp",
     "team2": "منتخب السويس بتروجت",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d985d986d8aad8aed8a8-d8a7d984d8b3d988d98ad8b3-d8a8d8aad8b1d988d8acd8aa-1.webp",
-    "time": "3:00 PM",
-    "status": "لم تبدأ بعد",
+    "time": "16:00",
+    "status": "انتهت",
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١‏/١‏/٢٠٢٧، ١٢:٤٧:٣٤ م",
+    "LastTime": "١‏/١‏/٢٠٢٧، ٨:٣٥:٠٨ م",
     "stream": ""
   },
   {
@@ -30,25 +43,12 @@
     "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d986d8b5d8b1-6.webp",
     "team2": "الهلال",
     "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a7d984d987d984d8a7d984-5.webp",
-    "time": "4:30 PM",
-    "status": "لم تبدأ بعد",
+    "time": "17:30",
+    "status": "انتهت",
     "league": "",
     "streamUrl": "",
     "channel": "غير متوفر",
-    "LastTime": "١‏/١‏/٢٠٢٧، ١٢:٤٧:٣٤ م",
-    "stream": ""
-  },
-  {
-    "team1": "ليدز يونايتد",
-    "team1Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d984d98ad8afd8b2-d98ad988d986d8a7d98ad8aad8af-6.webp",
-    "team2": "إيفرتون",
-    "team2Logo": "https://fabor-tv.to/wp-content/uploads/2026/12/d8a5d98ad981d8b1d8aad988d986-7.webp",
-    "time": "8:00 PM",
-    "status": "لم تبدأ بعد",
-    "league": "",
-    "streamUrl": "",
-    "channel": "غير متوفر",
-    "LastTime": "١‏/١‏/٢٠٢٧، ١٢:٤٧:٣٤ م",
+    "LastTime": "١‏/١‏/٢٠٢٧، ٨:٣٥:٠٨ م",
     "stream": ""
   }
 ]
